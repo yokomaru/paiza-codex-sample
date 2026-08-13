@@ -1,0 +1,7 @@
+# APIキーなどの秘密情報を含む環境変数ファイルをCodexのコンテキストから除外する。
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
